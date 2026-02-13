@@ -1,0 +1,28 @@
+package SystemDesign.TicTacToeGame;
+
+import java.util.Arrays;
+
+public class Board {
+    private int rows, columns;
+    private Symbol [][] board;
+
+    public Board(int rows, int columns){
+        this.rows = rows;
+        this.columns = columns;
+        this.board = new Symbol[rows][columns];
+
+        Arrays.fill(board, Symbol.EMPTY);
+    }
+
+    public boolean isValidMove(int[] move){
+        return board[move[0]][move[1]].equals(Symbol.EMPTY) ? true : false;
+    }
+
+    public void placeSymbol(int[] move, Symbol playerSymbol) {
+        if(!isValidMove(move))
+            throw new GameException("Invalid move, Already occupied");
+        
+        this.board[move[0]][move[1]] = playerSymbol;
+        notifyPlayers();
+    }
+}

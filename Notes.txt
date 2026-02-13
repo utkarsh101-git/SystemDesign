@@ -1,0 +1,21 @@
+Game Rules
+My understanding:
+    There will be a m*n (3*3) matrixs board
+    There would be only 2 valid symbols X and O 
+    This would be an 2 player game 
+    One by one each player will make thier move
+        Moves can be made only to empty slots in the board
+        Once all the empty slots are filled game will end 
+            and on that state will determine which player won or Game tie
+
+    Clarified all open queries and requirement
+
+    Before starting : tell what u will be implementing from your side
+
+        Player -> creation -> factory design pattern to create the players
+        Player -> will make a move -> Strategy design pattern to make a move
+        
+        Game state -> management -> state design pattern to track the state
+            ->Notifying the players about the updated state we can also utilize the observer design pattern
+
+            
