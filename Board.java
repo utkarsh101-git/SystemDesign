@@ -9,6 +9,8 @@ public class Board {
     private Symbol [][] board;
 
     public Board(int rows, int columns){
+        if(rows < 0 || columns < 0)
+            throw new NegativeArraySizeException();
         this.rows = rows;
         this.columns = columns;
         this.board = new Symbol[rows][columns];
