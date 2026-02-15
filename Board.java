@@ -1,7 +1,9 @@
 package SystemDesign.TicTacToeGame;
 
 import java.util.Arrays;
-
+/**
+ * This is a board
+ */
 public class Board {
     private int rows, columns;
     private Symbol [][] board;
