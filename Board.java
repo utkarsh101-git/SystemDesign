@@ -15,6 +15,8 @@ public class Board {
         this.columns = columns;
         this.board = new Symbol[rows][columns];
         // added by master branch
+
+        // added by feature3 branch
         Arrays.fill(board, Symbol.EMPTY);
     }
 
