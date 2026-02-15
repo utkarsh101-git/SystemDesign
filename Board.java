@@ -14,7 +14,7 @@ public class Board {
         this.rows = rows;
         this.columns = columns;
         this.board = new Symbol[rows][columns];
-
+        // added by master branch
         Arrays.fill(board, Symbol.EMPTY);
     }
 
