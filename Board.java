@@ -16,6 +16,9 @@ public class Board {
         Arrays.fill(board, Symbol.EMPTY);
     }
 
+    /**
+     * Docs for isValidMove Method
+     */
     public boolean isValidMove(int[] move){
         return board[move[0]][move[1]].equals(Symbol.EMPTY) ? true : false;
     }
